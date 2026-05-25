@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:background="#020617"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/consoleHeader"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="IT NEXUS AUDIT CONSOLE"
+        android:textColor="#34D399"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/operationalLogs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="[SYSTEM LOG]: Initializing de-obfuscation..."
+        android:textColor="#94A3B8"
+        android:textSize="14sp"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:id="@+id/extractedArtifactView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#090D16"
+        android:padding="20dp"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:text="Waiting for artifact..." />
+
+</LinearLayout>

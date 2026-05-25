@@ -1,0 +1,24 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = "ITNexus-Vault-CTF"
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+include ':app'
+
+gradle.beforeProject { project ->
+    def buildDirName = "/tmp/itnexus-vault-build/${project.name}"
+    project.layout.buildDirectory.set(file(buildDirName))
+}
